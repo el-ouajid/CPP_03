@@ -1,5 +1,7 @@
 # C++ Module 03 · Inheritance
 
+[C++ coursework index](https://github.com/el-ouajid/42-cursus#c98-coursework) · [Previous module (CPP_02)](https://github.com/el-ouajid/CPP_02) · [Next module (CPP_04)](https://github.com/el-ouajid/CPP_04)
+
 Inheritance and reusable behavior in a small class hierarchy. Coursework from the 42 Network, built with the C++98 standard.
 
 | Exercise | Focus | Executable |
